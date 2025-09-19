@@ -1,24 +1,29 @@
-import logo from './logo.svg';
+
+import { Route, Routes } from 'react-router-dom';
 import './App.css';
+import Navbar from './components/navbar/Navbar';
+import Home from './pages/Home/Home';
+import Cart from './pages/Cart/Cart';
+import OrderPlaced from './pages/OrderPlaced/OrderPlaced';
+import Footer from './components/Footer/Footer';
+import { useState } from 'react';
+import Login from './components/Login/Login';
 
 function App() {
+   const [showLogin,setShowLogin]=useState(false)
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <>
+    {showLogin?<Login setShowLogin={setShowLogin}/>:<></>}
+    <Navbar setShowLogin={setShowLogin} showLogin={showLogin}/>
+    <div className="App" id='app'>
+      <Routes>
+        <Route path='/' element={<Home/>}/>
+        <Route path='/cart' element={<Cart/>}/>
+        <Route path='/order' element={<OrderPlaced/>}/>
+      </Routes>
     </div>
+    <Footer/>
+    </>
   );
 }
 

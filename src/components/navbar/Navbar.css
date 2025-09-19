@@ -1,0 +1,134 @@
+nav {
+    display: flex
+;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+    width: 80%;
+    place-self: center;
+}
+.navbar {
+    position: sticky;
+    z-index: 169;
+    top: 0px;
+    /* backdrop-filter: blura(8px); */
+    background-color: white;
+    /* box-shadow: 0px 0px 11px black; */
+    box-shadow: 0px 0px 10px #00000015;
+}
+nav ul {
+    list-style: none;
+    display: flex
+;
+    gap: 20px;
+    font-size: 18px;
+    color: #49557e;
+    text-transform: capitalize;
+    cursor: pointer;
+    padding: 3px 0px;
+    align-items: center;
+}
+.navbar-right-side-content {
+    display: flex
+;
+    gap: 22px;
+    align-items: center;
+}
+button.btn-sign {
+    outline: none;
+    background: transparent;
+    border: 1px solid tomato;
+    font-size: 18px;
+    padding: 10px 30px;
+    border-radius: 50px;
+    color: tomato;
+    cursor: pointer;
+    text-transform: capitalize;
+    transition: 0.3s;
+}
+button.btn-sign-active{
+  background-color:tomato;
+    color: white;  
+    outline: none;
+    border-radius: 50px;
+    text-transform: capitalize;
+    font-size: 18px;
+    padding: 10px 30px;
+    cursor: pointer;
+    border: none;
+ }
+button.btn-sign:hover {
+    background-color:tomato;
+    color: white;
+}
+ 
+a.active {
+    border-bottom: 2px solid #49557e;
+    padding: 2px 0px;
+}
+.bag-dot-content{
+    position: relative;
+}
+.dot {
+    position: absolute;
+    background-color: tomato;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    top: -8px;
+    right: -8px;
+}
+.search-icon{
+    cursor: pointer;
+}
+.bag-dot-content{
+    cursor: pointer;
+}
+ @media (max-width:1050px) {
+    .logo-icon{
+        width: 140px;
+    }
+    .navbar-left-side-content{
+        gap:20px;
+        font-size: 17px;
+    }
+    .navbar-right-side-content{
+        gap: 30px;
+    }
+    .navbar-right-side-content img{
+          width: 22px;
+    }
+    .btn-sign{
+        padding: 8px 25px;
+    }
+    /* .dot{
+        width: 13px;
+        height: 13px;
+    } */
+ }
+ @media (max-width:900px) {
+    .logo-icon{
+        width: 110px;
+    }
+    .navbar-left-side-content{
+        gap:15px;
+        font-size: 16px;
+    }
+    .navbar-right-side-content{
+        gap: 20px;
+    }
+    .navbar-right-side-content img{
+          width: 20px;
+    }
+    button.btn-sign{
+        padding: 7px 20px;
+        font-size: 15px;
+    }
+    
+ }
+ 
+ @media (max-width:776px){
+     .navbar-left-side-content{
+        display: none;
+    }
+ }
